@@ -136,6 +136,7 @@ braiins_os|26.08||
 braiins_os|26.08.1||
 braiins_os|26.09||
 braiins_os|26.09.1 / 2026-09-23-0-d6cb014c-26.09.1-plus||
+braiins_os|26.11 / 2026-11-24-0-05bd4b38-26.11-plus||
 braiins_os|bos_24_09||stable
 braiins_os|v26.05||
 vnish|1.2.5||
@@ -237,6 +238,9 @@ other|v1.0.1 (2026-07)||
 other|v1.0.2-20260806 (2026-08)||
 other|v1.31||
 other|v1.32||
+other|v1.34||
+other|v1.35||
+other|v1.36 (build/date unknown)||
 other|V2.0.3-20260625 (2026-06)||
 other|v2.15.4||
 other|V3.0.2-20260802 (2026-08)||
