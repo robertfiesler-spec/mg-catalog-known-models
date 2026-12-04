@@ -41,6 +41,7 @@ hammer-miner-thor-x1|Hammer Miner Thor X1|2026-09-21|hashrateindex.com
 harlo-h15-dual|Harlo H15 Dual|2026-11-21|heliumdeploy.com
 heatbit-bitair|Heatbit Bitair|2026-09-14|www.asicminervalue.com
 heatbit-bitwater|Heatbit Bitwater|2026-10-25|heatbit.com
+heatbit-canvas|Heatbit Canvas|2026-12-04|heatbit.com
 heatbit-maxi|Heatbit Maxi|2026-12-01|www.asicminervalue.com
 heatbit-maxi-pro|Heatbit Maxi Pro|2026-12-01|www.asicminervalue.com
 jingle-miner-btc-solo-lite|Jingle Miner BTC Solo Lite|2026-09-03|www.asicminervalue.com

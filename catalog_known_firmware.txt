@@ -39,6 +39,7 @@ stock_bitmain|FR-1.39(260318-S21-Pro+).bmu||
 stock_bitmain|FR-1.61||
 stock_bitmain|FR-1.6(260630-S21++).bmu||
 stock_bitmain|FR-1.79(260630-S21-Pro+).bmu||
+stock_bitmain|FR-1.8(260921-S23e-U2H)||
 stock_bitmain|stock_s19j_pro||
 stock_bitmain|stock_s21_exp||stable
 stock_microbt|20251209.16|2026-03-04|stable
